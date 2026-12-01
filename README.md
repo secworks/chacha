@@ -1,9 +1,21 @@
-[![build-openlane-sky130](https://github.com/secworks/chacha/actions/workflows/ci.yml/badge.svg?branch=master&event=push)](https://github.com/secworks/chacha/actions/workflows/ci.yml)
-
 chacha
 ========
 
 Verilog 2001 implementation of the ChaCha stream cipher.
+
+### Actions
+[![Icarus Verilog](https://github.com/secworks/chacha/actions/workflows/icarus.yml/badge.svg?branch=master&event=push)](https://github.com/secworks/chacha/actions/workflows/icarus.yml)
+[![Verilator lint](https://github.com/secworks/chacha/actions/workflows/verilator.yml/badge.svg?branch=master&event=push)](https://github.com/secworks/chacha/actions/workflows/verilator.yml)
+[![Lattice iCE40](https://github.com/secworks/chacha/actions/workflows/ice40.yml/badge.svg?branch=master&event=push)](https://github.com/secworks/chacha/actions/workflows/ice40.yml)
+[![Lattice ECP5](https://github.com/secworks/chacha/actions/workflows/ecp5.yml/badge.svg?branch=master&event=push)](https://github.com/secworks/chacha/actions/workflows/ecp5.yml)
+[![Gowin](https://github.com/secworks/chacha/actions/workflows/gowin.yml/badge.svg?branch=master&event=push)](https://github.com/secworks/chacha/actions/workflows/gowin.yml)
+[![AMD Artix-7](https://github.com/secworks/chacha/actions/workflows/artix7.yml/badge.svg?branch=master&event=push)](https://github.com/secworks/chacha/actions/workflows/artix7.yml)
+[![LibreLane SKY130](https://github.com/secworks/chacha/actions/workflows/sky130.yml/badge.svg?branch=master&event=workflow_dispatch)](https://github.com/secworks/chacha/actions/workflows/sky130.yml)
+[![LibreLane GF180MCU](https://github.com/secworks/chacha/actions/workflows/gf180mcu.yml/badge.svg?branch=master&event=workflow_dispatch)](https://github.com/secworks/chacha/actions/workflows/gf180mcu.yml)
+[![actionlint](https://github.com/secworks/chacha/actions/workflows/actionlint.yml/badge.svg?branch=master&event=push)](https://github.com/secworks/chacha/actions/workflows/actionlint.yml)
+
+[![FuseSoC](https://img.shields.io/badge/Powered%20by-FuseSoC-blue)](https://github.com/olofk/fusesoc)
+[![Edalize](https://img.shields.io/badge/Powered%20by-Edalize-blue)](https://github.com/olofk/edalize)
 
 ## Status ##
 The core is completed and has been implemented and used in several FPGA

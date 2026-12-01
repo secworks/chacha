@@ -1,0 +1,11 @@
+DESIGN_NAME: chacha
+PDK: sky130A
+VERILOG_FILES:
+  - dir::../src/rtl/chacha_qr.v
+  - dir::../src/rtl/chacha_core.v
+  - dir::../src/rtl/chacha.v
+CLOCK_PORT: clk
+CLOCK_PERIOD: 26.01
+FP_CORE_UTIL: 25
+MAX_FANOUT_CONSTRAINT: 6
+PL_TARGET_DENSITY_PCT: 30

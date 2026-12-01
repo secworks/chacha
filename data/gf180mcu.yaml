@@ -1,0 +1,8 @@
+DESIGN_NAME: chacha
+PDK: gf180mcuD
+VERILOG_FILES:
+  - dir::../src/rtl/chacha_qr.v
+  - dir::../src/rtl/chacha_core.v
+  - dir::../src/rtl/chacha.v
+CLOCK_PORT: clk
+CLOCK_PERIOD: 100 # ns (10 MHz)
