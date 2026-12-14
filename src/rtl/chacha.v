@@ -174,7 +174,7 @@ module chacha(
           init_reg   <= 0;
           next_reg   <= 0;
           keylen_reg <= 0;
-          rounds_reg <= 5'h0;
+          rounds_reg <= 5'h8;
           iv_reg[0]  <= 32'h0;
           iv_reg[1]  <= 32'h0;
 
